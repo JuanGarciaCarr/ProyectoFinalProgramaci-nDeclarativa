@@ -1,0 +1,84 @@
+regla,clave,prolog,python,coincide
+R1,Azogues,Cañar,Cañar,SI
+R1,Catamayo,Loja,Loja,SI
+R1,Cayambe,Pichincha,Pichincha,SI
+R1,Cuenca,Azuay,Azuay,SI
+R1,Gualaceo,Azuay,Azuay,SI
+R1,Loja,Loja,Loja,SI
+R1,Paute,Azuay,Azuay,SI
+R1,Quito,Pichincha,Pichincha,SI
+R2,Azogues,Cañar > Ecuador,Cañar > Ecuador,SI
+R2,Catamayo,Loja > Ecuador,Loja > Ecuador,SI
+R2,Cayambe,Pichincha > Ecuador,Pichincha > Ecuador,SI
+R2,Cuenca,Azuay > Ecuador,Azuay > Ecuador,SI
+R2,Gualaceo,Azuay > Ecuador,Azuay > Ecuador,SI
+R2,Loja,Loja > Ecuador,Loja > Ecuador,SI
+R2,Paute,Azuay > Ecuador,Azuay > Ecuador,SI
+R2,Quito,Pichincha > Ecuador,Pichincha > Ecuador,SI
+R3,Azogues,250000.00,250000.00,SI
+R3,Catamayo,48520363.33,48520363.33,SI
+R3,Cayambe,493167398.60,493167398.60,SI
+R3,Cuenca,3757847867.34,3757847867.34,SI
+R3,Gualaceo,46732062.25,46732062.25,SI
+R3,Loja,558957091.42,558957091.42,SI
+R3,Paute,31428725.51,31428725.51,SI
+R3,Quito,31821628835.88,31821628835.88,SI
+R4,Azuay,3836008655.10,3836008655.10,SI
+R4,Cañar,250000.00,250000.00,SI
+R4,Loja,607477454.75,607477454.75,SI
+R4,Pichincha,32314796234.48,32314796234.48,SI
+R5,Agricultura,1163059283.69,1163059283.69,SI
+R5,Alojamiento,965095893.04,965095893.04,SI
+R5,Comercio,26902707403.70,26902707403.70,SI
+R5,Construccion,1072556319.35,1072556319.35,SI
+R5,Manufactura,6655113444.55,6655113444.55,SI
+R6,numero_de_registros,211,211,SI
+R6,total_usd,36758532344.33,36758532344.33,SI
+R7,promedio,174211053.76,174211053.76,SI
+R8,Agricultura,32,32,SI
+R8,Alojamiento,13,13,SI
+R8,Comercio,32,32,SI
+R8,Construccion,16,16,SI
+R8,Manufactura,23,23,SI
+R9,Agricultura,588077283.50,588077283.50,SI
+R9,Alojamiento,1995067.73,1995067.73,SI
+R9,Comercio,4298770151.39,4298770151.39,SI
+R9,Construccion,4057045.02,4057045.02,SI
+R9,Manufactura,535981199.84,535981199.84,SI
+R10,2026-01,5468431818.88,5468431818.88,SI
+R10,2026-02,5271091578.79,5271091578.79,SI
+R10,2026-03,6144660290.59,6144660290.59,SI
+R10,2026-04,6493417161.76,6493417161.76,SI
+R10,2026-05,6401903570.31,6401903570.31,SI
+R10,2026-06,6979027924.00,6979027924.00,SI
+R11,Agricultura/Azuay,49159325.50,49159325.50,SI
+R11,Agricultura/Cañar,0,0,SI
+R11,Agricultura/Loja,15433109.48,15433109.48,SI
+R11,Agricultura/Pichincha,1098466848.71,1098466848.71,SI
+R11,Alojamiento/Azuay,99414449.01,99414449.01,SI
+R11,Alojamiento/Cañar,0,0,SI
+R11,Alojamiento/Loja,20786350.43,20786350.43,SI
+R11,Alojamiento/Pichincha,844895093.60,844895093.60,SI
+R11,Comercio/Azuay,2478320720.40,2478320720.40,SI
+R11,Comercio/Cañar,250000.00,250000.00,SI
+R11,Comercio/Loja,476175089.41,476175089.41,SI
+R11,Comercio/Pichincha,23947961593.89,23947961593.89,SI
+R11,Construccion/Azuay,123511606.35,123511606.35,SI
+R11,Construccion/Cañar,0,0,SI
+R11,Construccion/Loja,29279243.89,29279243.89,SI
+R11,Construccion/Pichincha,919765469.11,919765469.11,SI
+R11,Manufactura/Azuay,1085602553.84,1085602553.84,SI
+R11,Manufactura/Cañar,0,0,SI
+R11,Manufactura/Loja,65803661.54,65803661.54,SI
+R11,Manufactura/Pichincha,5503707229.17,5503707229.17,SI
+R12,> 3000000000,"29,64,99,134,169,204","29,64,99,134,169,204",SI
+R12,< 120000,"12,15,58,198","12,15,58,198",SI
+R13,sector,Comercio,Comercio,SI
+R13,total,26902707403.70,26902707403.70,SI
+R14,sector,Alojamiento,Alojamiento,SI
+R14,total,965095893.04,965095893.04,SI
+R15,Azuay,Cuenca,Cuenca,SI
+R15,Cañar,Azogues,Azogues,SI
+R15,Loja,Loja,Loja,SI
+R15,Pichincha,Quito,Quito,SI
+V1,inconsistentes,0,0,SI

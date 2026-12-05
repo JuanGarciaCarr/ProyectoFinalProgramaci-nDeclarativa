@@ -1,0 +1,12 @@
+caso,consulta,esperado,prolog,python,correcto
+Provincia de un cantón,provincia_de(Paute),"[('Paute', 'Azuay')]","[('Paute', 'Azuay')]","[('Paute', 'Azuay')]",SI
+Cantones de una provincia (backtracking),cantones_de(Azuay),"[('Cuenca', 'Azuay'), ('Gualaceo', 'Azuay'), ('Paute', 'Azuay')]","[('Cuenca', 'Azuay'), ('Gualaceo', 'Azuay'), ('Paute', 'Azuay')]","[('Cuenca', 'Azuay'), ('Gualaceo', 'Azuay'), ('Paute', 'Azuay')]",SI
+Jerarquía recursiva de Loja,dentro_de(Loja),"[('Loja', 'Loja > Ecuador')]","[('Loja', 'Loja > Ecuador')]","[('Loja', 'Loja > Ecuador')]",SI
+Ventas del cantón Cuenca,ventas_canton(Cuenca),"[('Cuenca', '3757847867.34')]","[('Cuenca', '3757847867.34')]","[('Cuenca', '3757847867.34')]",SI
+Ventas de la provincia Loja,ventas_provincia(Loja),"[('Loja', '607477454.75')]","[('Loja', '607477454.75')]","[('Loja', '607477454.75')]",SI
+Ventas de enero 2026,ventas_mes(2026-01),"[('2026-01', '5468431818.88')]","[('2026-01', '5468431818.88')]","[('2026-01', '5468431818.88')]",SI
+Registros mayores a 3 000 millones USD,ventas_mayores_a(3000000000),"[('> 3000000000', '29,64,99,134,169,204')]","[('> 3000000000', '29,64,99,134,169,204')]","[('> 3000000000', '29,64,99,134,169,204')]",SI
+Cantón líder de Azuay,canton_lider(Azuay),"[('Azuay', 'Cuenca')]","[('Azuay', 'Cuenca')]","[('Azuay', 'Cuenca')]",SI
+Cantón inexistente (error esperado),ventas_canton(Machala),sin resultados,sin resultados,sin resultados,SI
+Sector inexistente (error esperado),ventas_sector(Mineria),sin resultados,sin resultados,sin resultados,SI
+Mes sin ventas (error esperado),ventas_mes(2026-12),sin resultados,sin resultados,sin resultados,SI

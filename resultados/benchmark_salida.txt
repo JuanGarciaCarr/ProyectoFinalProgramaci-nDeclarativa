@@ -1,0 +1,11 @@
+Python 3.13.18 | SWI-Prolog 9.0.4 | Linux x86_64
+Cada medición = 5 rondas de las 15 reglas; mediana de 3.
+
+Registros | Prolog sin tabling | Prolog con tabling |     Python | Coinciden
+      210 |            7.74 ms |            7.05 ms |    4.14 ms | SI
+     2100 |           64.95 ms |           30.85 ms |   40.14 ms | SI
+    21000 |          711.41 ms |          323.44 ms |  453.67 ms | SI
+   210000 |         6717.64 ms |         3111.87 ms | 4718.07 ms | SI
+
+Gráfica: resultados/grafica_rendimiento.png
+Tabla:   resultados/benchmark.csv

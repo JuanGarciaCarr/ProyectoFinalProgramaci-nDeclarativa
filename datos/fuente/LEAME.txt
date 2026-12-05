@@ -1,0 +1,22 @@
+sri_ventas_2026.csv - archivo original, sin modificaciones
+
+Fuente: Servicio de Rentas Internas (SRI). (2026). Ventas_Compras 2026: sri_ventas_2026
+[Conjunto de datos]. Portal de Datos Abiertos del Ecuador. Licencia Creative Commons
+Atribución (CC BY).
+https://www.datosabiertos.gob.ec/dataset/?organization=sri-servicio-de-rentas-internas&tags=ventas
+
+Contenido: ventas y compras declaradas por año, mes, sector económico (CIIU nivel 1),
+provincia y cantón. Enero a junio de 2026. 25 339 filas.
+Formato: separador "|", decimales con coma, codificación ISO-8859-1 (latin-1).
+
+Columnas: AÑO | MES | CODIGO_SECTOR_N1 | PROVINCIA | CANTON | VENTAS_NETAS_TARIFA_GRAVADA |
+VENTAS_NETAS_TARIFA_0 | VENTAS_NETAS_TARIFA_VARIABLE | VENTAS_NETAS_TARIFA_5 | EXPORTACIONES |
+COMPRAS_NETAS_TARIFA_GRAVADA | COMPRAS_NETAS_TARIFA_0 | IMPORTACIONES | COMPRAS_RISE |
+TOTAL_COMPRAS | TOTAL_VENTAS
+
+Copia obtenida de: https://github.com/Jguea24/api_ventas_sri (commit 3a7864a, 24/09/2026)
+SHA-256: 6e649c6c2e4dbb1a17c57a83e019649d0de7cb912499b0a19b72ff4de068cef7
+
+Comprobación: la suma de TOTAL_VENTAS del archivo (USD 138 388,6 millones a nivel nacional;
+USD 51 672,5 millones en Pichincha) coincide con las cifras del primer semestre de 2026
+publicadas por el SRI en la prensa (Primicias, julio de 2026).

@@ -1,0 +1,5 @@
+Python 3.13.18
+SWI-Prolog 9.0.4
+Linux 6.18.44-fc-v1252 x86_64
+x86_64
+Repeticiones por medición: 5; mediana de 3

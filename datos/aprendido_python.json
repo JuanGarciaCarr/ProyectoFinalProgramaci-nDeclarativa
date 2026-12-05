@@ -1,0 +1,25 @@
+{
+  "cantones": [
+    [
+      "Azogues",
+      "Cañar"
+    ]
+  ],
+  "provincias": [
+    "Cañar"
+  ],
+  "sectores": [],
+  "ventas": [
+    {
+      "id": 211,
+      "anio": 2026,
+      "mes": 6,
+      "canton": "Azogues",
+      "provincia": "Cañar",
+      "sector": "Comercio",
+      "locales": 250000.0,
+      "exportaciones": 0.0,
+      "total": 250000.0
+    }
+  ]
+}
